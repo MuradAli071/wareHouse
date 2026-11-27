@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  color-scheme: light;
+  --theme-surface: 255 255 255;
+  --theme-slate-50: 248 250 252;
+  --theme-slate-100: 241 245 249;
+  --theme-slate-200: 226 232 240;
+  --theme-slate-300: 203 213 225;
+  --theme-slate-400: 148 163 184;
+  --theme-slate-500: 100 116 139;
+  --theme-slate-600: 71 85 105;
+  --theme-slate-700: 51 65 85;
+  --theme-slate-800: 30 41 59;
+  --theme-slate-900: 15 23 42;
+  --theme-blue-50: 239 246 255;
+  --theme-blue-100: 219 234 254;
+  --theme-rose-50: 255 241 242;
+  --theme-rose-100: 255 228 230;
+  --theme-rose-200: 254 205 211;
+  --theme-rose-400: 251 113 133;
+  --theme-emerald-50: 236 253 245;
+  --theme-emerald-200: 167 243 208;
+}
+
+:root.dark {
+  color-scheme: dark;
+  --theme-surface: 30 41 59;
+  --theme-slate-50: 15 23 42;
+  --theme-slate-100: 30 41 59;
+  --theme-slate-200: 51 65 85;
+  --theme-slate-300: 71 85 105;
+  --theme-slate-400: 148 163 184;
+  --theme-slate-500: 148 163 184;
+  --theme-slate-600: 203 213 225;
+  --theme-slate-700: 203 213 225;
+  --theme-slate-800: 226 232 240;
+  --theme-slate-900: 248 250 252;
+  --theme-blue-50: 30 58 138;
+  --theme-blue-100: 30 64 175;
+  --theme-rose-50: 76 5 25;
+  --theme-rose-100: 136 19 55;
+  --theme-rose-200: 159 18 57;
+  --theme-rose-400: 190 18 60;
+  --theme-emerald-50: 2 44 34;
+  --theme-emerald-200: 6 95 70;
+}
+
+:root.dark .text-slate-950 {
+  color: rgb(248 250 252);
+}
+
+:root.dark .text-white {
+  color: rgb(255 255 255);
+}
+
+:root.dark .text-blue-700 {
+  color: rgb(147 197 253);
+}
+
+:root.dark .text-blue-800 {
+  color: rgb(191 219 254);
+}
+
+:root.dark .text-blue-900 {
+  color: rgb(219 234 254);
+}
+
+:root.dark .text-rose-600,
+:root.dark .text-rose-700 {
+  color: rgb(253 164 175);
+}
+
+:root.dark .text-rose-800 {
+  color: rgb(254 205 211);
+}
+
+:root.dark .text-emerald-700 {
+  color: rgb(110 231 183);
+}
+
+:root.dark .text-emerald-800 {
+  color: rgb(167 243 208);
+}
+
+:root.dark .focus-visible\:outline-blue-700:focus-visible {
+  outline-color: rgb(96 165 250);
+}
+
+:root.dark .focus-visible\:outline-rose-700:focus-visible {
+  outline-color: rgb(253 164 175);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: rgb(var(--theme-slate-50));
+  color: rgb(var(--theme-slate-900));
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input {
+  font: inherit;
+}
